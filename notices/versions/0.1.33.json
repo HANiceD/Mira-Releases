@@ -1,0 +1,104 @@
+{
+  "version": "0.1.33",
+  "date": "2026-12-02",
+  "contributors": [],
+  "banner": {
+    "url": "https://api.heymira.online/notice/assets/v0.1.33-4x1.webp",
+    "altByLocale": {
+      "zh-CN": "全新 R1 形象的 Mira 与肩上的橘猫，搭配深底暖陶色调与金色四角星 Mira 字标",
+      "en": "Mira in her new R1 look with her ginger tabby cat beside the warm terracotta and gold-star Mira wordmark"
+    }
+  },
+  "contentByLocale": {
+    "zh-CN": {
+      "intro": "Mira 0.1.33 启用全新 R1 品牌形象与 25 款原创伙伴头像，带来同账号智能模型组与 OpenAI 混合账号组、插件引擎本机新能力、原生 Agent-Net 设备连接及多项桌面与手机端升级。请安装新版桌面与手机应用以获得新应用图标、macOS 灵动岛形象与 Antigravity 手机原生用量小组件。",
+      "topics": [
+        {
+          "id": "mira-r1-brand-identity",
+          "title": "全新 Mira 品牌形象与原创伙伴头像",
+          "text": "启用定稿的 R1 主形象、独立默认 R1 头像、25 款原创伙伴头像与 6 款可选应用图标，更新桌面新建页排版及 macOS 灵动岛默认形象。已有伙伴保存的头像副本与历史头像兼容保持不变。"
+        },
+        {
+          "id": "mixed-account-groups-and-models",
+          "title": "智能模型组、混合账号组与模型体验",
+          "text": "支持智能模型组编排与 Antigravity 交接，同一账号下的 OpenAI 登录与 API Key 可合并进同一账号组并支持出错换路。自建订阅补齐周配额与当日费用，自定义模型可上传图标，Codex 与 Pi 的模型与错误提示更清晰。"
+        },
+        {
+          "id": "plugin-engine-capabilities",
+          "title": "插件引擎新能力与安全授权",
+          "text": "已批准的插件引擎新增斜杠调用宿主技能、辅助标题、同机 worktree、Learn 技能捕获、目标与经授权的个人消息渠道。支持对话内安装插件包、工作目录快捷入口及设备码安全授权。"
+        },
+        {
+          "id": "plugin-updates-and-market",
+          "title": "插件页面焕新与 10 款插件升级",
+          "text": "桌面插件页按 Mira 布局焕新，手机插件目录选择更清晰。同批升级 GitHub（1.5.55，恢复完整 PR 工作流）、GitLab（1.4.2，支持宿主管理连接与 MR 卡片）、设备模拟器（Baguette 0.5.1）、ZCode（0.94.1）与 AgentCompass（0.7.10）等 10 款插件。"
+        },
+        {
+          "id": "desktop-side-chat-and-reading",
+          "title": "桌面对话、副对话与阅读导航",
+          "text": "侧边追问改为先打开界面、任务确认后再发送。键盘快捷键支持实时搜索，恢复任务内全量图片画廊、消息导航预览及长图导出圆形勾选，关闭视频预览即时释放资源。"
+        },
+        {
+          "id": "buddies-channels-and-automations",
+          "title": "伙伴、个人消息渠道与自动化",
+          "text": "更新伙伴欢迎语并支持插话状态恢复，群聊按授权字段显示群昵称，个人飞书优化文件处理。自动化支持原子绑定检查、本机换引擎与前置脚本精准报错，安全代输入更稳。"
+        },
+        {
+          "id": "devices-and-reliability",
+          "title": "设备连接提速与升级清理说明",
+          "text": "引入原生 Agent-Net 运行时（Apple Silicon 原生加速，其余平台自动回退 WASM）并优化弱网中继重连与设备改名同步。重要说明：升级后将不可逆清理此前已删除任务残留的本地历史记录，活跃任务不受影响；新增本地数据库只读诊断与损坏隔离。"
+        },
+        {
+          "id": "mobile-widgets-and-continuity",
+          "title": "手机端用量小组件与断网续航",
+          "text": "iOS 与 Android 原生用量小组件及手机用量页加入 Antigravity 图标与配额显示，需安装新版手机应用。修复断网与锁屏后的登录态保持，优化列表滚动恢复与图片缓存。"
+        }
+      ]
+    },
+    "en": {
+      "intro": "Mira 0.1.33 launches our new R1 brand identity and 25 original companion avatars, alongside smart model groups, same-account OpenAI mixed account groups, native Agent-Net device networking, and desktop and mobile upgrades. Install the updated desktop and mobile apps to get the new app icons, macOS Dynamic Island mascot, and native Antigravity mobile usage widgets.",
+      "topics": [
+        {
+          "id": "mira-r1-brand-identity",
+          "title": "New Mira R1 brand & original companion avatars",
+          "text": "Adopts the finalized R1 look, standalone default R1 avatar, 25 original companion avatars, and 6 selectable app icons, along with refreshed new-session framing and the macOS Dynamic Island mascot. Existing saved companion avatars and legacy compatibility remain unchanged."
+        },
+        {
+          "id": "mixed-account-groups-and-models",
+          "title": "Smart model groups, mixed groups & models",
+          "text": "Adds smart model group routing and Antigravity handoff, and lets same-account OpenAI sign-ins and API keys share one group with automatic fallback. Self-hosted subscriptions add weekly quota and daily cost estimates, custom models support uploaded icons, and Codex and Pi report models and errors more clearly."
+        },
+        {
+          "id": "plugin-engine-capabilities",
+          "title": "Plugin engine capabilities and safe auth",
+          "text": "Approved plugin engines add slash-triggered host skills, helper titles, local worktrees, Learn capture, goals, and authorized personal channels. Install plugin packages directly in chat, open plugins from the working directory, and authorize via device code."
+        },
+        {
+          "id": "plugin-updates-and-market",
+          "title": "Refreshed plugin page & 10 plugin updates",
+          "text": "The desktop plugin page adopts Mira's updated layout and mobile plugin directory selection is clearer. Updates 10 plugins including GitHub (1.5.55, full PR workflow restored), GitLab (1.4.2, host-managed connection & MR cards), Device Simulator (Baguette 0.5.1), ZCode (0.94.1), and AgentCompass (0.7.10)."
+        },
+        {
+          "id": "desktop-side-chat-and-reading",
+          "title": "Desktop chat, side chat, and navigation",
+          "text": "Side follow-ups now open first and send once confirmed. Keyboard shortcuts support live search, the session image gallery, message previews, and circular export selection return, and closing video previews releases playback resources promptly."
+        },
+        {
+          "id": "buddies-channels-and-automations",
+          "title": "Companions, personal channels & automations",
+          "text": "Refreshes companion welcome copy and steer recovery, displays authorized group nicknames, and improves personal Feishu file handling. Automations add atomic binding checks, local engine switching, accurate pre-run error lines, and steadier input handoff."
+        },
+        {
+          "id": "devices-and-reliability",
+          "title": "Faster device networking & upgrade cleanup note",
+          "text": "Introduces the native Agent-Net runtime (native acceleration on Apple Silicon, automatic WASM fallback elsewhere) and steadier slow-relay reconnects with cross-network device naming. Important: upgrading permanently purges residual local history from previously deleted tasks while leaving active tasks intact; adds read-only local DB diagnostics."
+        },
+        {
+          "id": "mobile-widgets-and-continuity",
+          "title": "Mobile usage widgets and continuity",
+          "text": "Adds Antigravity icons and quota display to the mobile usage screen and native iOS and Android widgets—install the updated mobile app to enable them. Preserves sign-in across offline locks and improves list scroll recovery and image caching."
+        }
+      ]
+    }
+  }
+}
