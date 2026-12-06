@@ -1,0 +1,64 @@
+{
+  "version": "0.1.35",
+  "date": "2026-12-06",
+  "contributors": [],
+  "banner": {
+    "url": "https://api.heymira.online/notice/assets/v0.1.35-4x1.webp",
+    "altByLocale": {
+      "zh-CN": "R1 形象的 Mira 与肩上的橘猫，搭配深底暖陶色调与金色四角星 Mira 字标",
+      "en": "Mira in her R1 look with her ginger tabby cat beside the warm terracotta and gold-star Mira wordmark"
+    }
+  },
+  "contentByLocale": {
+    "zh-CN": {
+      "intro": "Mira 0.1.35 是官方云端服务下线前的最终独立运行过渡版本，请桌面端与手机端用户务必升级。升级后，即使官方云端服务完全不可达，已有账号与本地任务、历史对话、伙伴、记忆、插件与自带模型配置仍可直接进入主界面，不再被迫退出登录；同时支持桌面端本机中转与远程直连。",
+      "topics": [
+        {
+          "id": "offline-zero-loss-entry",
+          "title": "7–14 天升级窗口与零丢数据离线直入",
+          "text": "请在官方云端服务正式下线前的 7–14 天过渡窗口内完成本版升级。官方云端不可达或停服后，桌面与手机客户端均会静默兜底并保留已登录账号，直接进入本地工作区继续使用历史任务、伙伴、记忆、已安装插件及自带 API Key 与本机 CLI，不再清空状态或被迫退登。"
+        },
+        {
+          "id": "self-hosted-relay-and-mobile-guides",
+          "title": "本机中转（47820）与手机端远程连接方案",
+          "text": "桌面端内置本机中转监听（默认端口 47820）并优化跨设备断网重连，设置页新增场景化连接引导。电脑之间可在局域网或虚拟组网内直连；手机端远程连接桌面端推荐通过 Tailscale Serve、Cloudflare Tunnel 或 Caddy 提供受信任 HTTPS 地址访问本机 47820 中转，也可按需在自有服务器通过 SSH（模式 A）部署中转服务。"
+        },
+        {
+          "id": "mira-r1-avatars-and-legacy-preservation",
+          "title": "R1 品牌形象、25 款原创伙伴头像与无损保留",
+          "text": "完整同步 R1 主形象、独立默认 R1 头像与 25 款原创伙伴头像，并保持既有兼容头像键与老用户已保存头像副本原样无损。同步更新手机端应用图标与桌面界面细节排版。"
+        },
+        {
+          "id": "mobile-full-app-upgrade-notice",
+          "title": "手机端需安装新版整包",
+          "text": "由于手机端包含原生依赖与离线守护底座更新，iOS（TestFlight Build 2026120601）与 Android（APK versionCode 23）须安装 0.1.35 新版整包，不能仅靠旧版热更替代。"
+        }
+      ]
+    },
+    "en": {
+      "intro": "Mira 0.1.35 is the final standalone transition release before official cloud services shut down—all desktop and mobile users should install this update. Once upgraded, if official cloud servers become unreachable, existing accounts, local tasks, conversation history, companions, memories, plugins, and custom model configurations remain intact and open straight into the workspace without forcing sign-out.",
+      "topics": [
+        {
+          "id": "offline-zero-loss-entry",
+          "title": "7–14 Day Upgrade Window & Zero-Loss Offline Entry",
+          "text": "Please upgrade both desktop and mobile clients within the 7–14 day transition window before official cloud shutdown. When official cloud endpoints fail or return errors, Mira falls back silently without blocking modals and opens saved accounts directly into the local workspace—preserving tasks, history, companions, memories, plugins, BYO API keys, and local CLI tools."
+        },
+        {
+          "id": "self-hosted-relay-and-mobile-guides",
+          "title": "Built-in Local Relay (47820) & Mobile Remote Connection Guides",
+          "text": "Desktop includes a built-in self-hosted relay host (default port 47820) and resilient reconnection, with scenario guides in Settings. Desktop-to-desktop connects directly over LAN or virtual networks; mobile remote connections work via a trusted HTTPS URL over Tailscale Serve, Cloudflare Tunnel, or Caddy pointing to port 47820, or via SSH deployment (Mode A) on your own server."
+        },
+        {
+          "id": "mira-r1-avatars-and-legacy-preservation",
+          "title": "R1 Brand Identity, 25 Original Companion Avatars & Legacy Preservation",
+          "text": "Ships the finalized R1 main look, standalone default R1 avatar, and 25 original companion avatars while preserving existing saved companion portraits and legacy compatibility keys without loss. Updates mobile app icons and refines desktop offline banner and login recovery layouts."
+        },
+        {
+          "id": "mobile-full-app-upgrade-notice",
+          "title": "Full Mobile App Reinstall Required",
+          "text": "Because 0.1.35 updates native dependencies and the offline resilience runtime, iOS (TestFlight Build 2026120601) and Android (APK versionCode 23) require installing the updated full app package rather than an over-the-air patch alone."
+        }
+      ]
+    }
+  }
+}
